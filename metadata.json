@@ -1,0 +1,6 @@
+{
+  "name": "Facilitlying",
+  "description": "Plataforma de Automação de Marketing com IA, Criação de eBooks e Conversão de Leads",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
